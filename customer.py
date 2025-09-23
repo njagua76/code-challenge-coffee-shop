@@ -15,3 +15,7 @@ class Customer:
         
         # if it's good store in a hidden variable
         self._name = value
+if __name__ == "__main__":
+    c = Customer("John")
+    print(c.name)        
+
